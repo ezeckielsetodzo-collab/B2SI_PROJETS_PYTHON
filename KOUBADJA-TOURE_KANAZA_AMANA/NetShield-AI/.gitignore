@@ -1,0 +1,25 @@
+
+# Environnement virtuel Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Données du dataset
+data/
+
+
+
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.log
+.DS_Store
